@@ -1,13 +1,19 @@
 #!/bin/bash
-# 03_launch_service.sh
-
+# =================================================================
+# Script Name: 03_launch_service.sh
+# Description: DGX Spark 环境 服务启动脚本
+# Version:     v1.0
+# Author:      昌国庆 (Leadtek)
+# Date:        2025-12-23
+# =================================================================
+set -e
 # --- 自动路径探测 ---
 SCRIPT_PATH=$(readlink -f "$0")
 SCRIPT_DIR=$(dirname "$SCRIPT_PATH")
 PROJECT_ROOT=$(dirname "$SCRIPT_DIR")
 
 CONTAINER_NAME="trtllm-multinode"
-MODEL_PATH_IN_CONTAINER="/model"
+MODEL_PATH_IN_CONTAINER="/model/Qwen3-235B-A22B-FP4"
 CONFIG_PATH_IN_CONTAINER="/etc/extra-llm-api-config.yml" 
 TP_SIZE=2 
 

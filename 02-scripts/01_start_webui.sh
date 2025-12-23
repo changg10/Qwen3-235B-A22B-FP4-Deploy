@@ -1,7 +1,13 @@
 #!/bin/bash
-# 01_start_webui.sh
-
+# =================================================================
+# Script Name: 01_start_webui.sh
+# Description: DGX Spark 环境 UI 启动脚本
+# Version:     v1.0
+# Author:      昌国庆 (Leadtek)
+# Date:        2025-12-23
+# =================================================================
 set -e
+
 CONTAINER_NAME="open-webui"
 
 # --- [新增] 自动获取本机 IP ---

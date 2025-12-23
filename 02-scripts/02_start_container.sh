@@ -1,5 +1,12 @@
 #!/bin/bash
-# 02_start_container.sh
+# =================================================================
+# Script Name: 02_start_container.sh
+# Description: DGX Spark 环境 容器启动脚本
+# Version:     v1.0
+# Author:      昌国庆 (Leadtek)
+# Date:        2025-12-23
+# =================================================================
+set -e
 
 # --- 自动路径探测 ---
 SCRIPT_PATH=$(readlink -f "$0")
@@ -43,7 +50,7 @@ docker run -d --rm \
   -e OMPI_MCA_rmaps_ppr_n_pernode="1" \
   -e OMPI_ALLOW_RUN_AS_ROOT="1" \
   -e OMPI_ALLOW_RUN_AS_ROOT_CONFIRM="1" \
-  -v "$MODEL_LOCAL_PATH":/model \
+  -v "$MODEL_LOCAL_PATH":/model/Qwen3-235B-A22B-FP4 \
   -v ~/.ssh:/tmp/.ssh:ro \
   -v "$HOSTFILE_LOCAL":/etc/openmpi-hostfile \
   -v "$CONFIG_LOCAL":/etc/extra-llm-api-config.yml \

@@ -1,6 +1,16 @@
 #!/bin/bash
+#!/bin/bash
+# =================================================================
+# Script Name: entrypoint.sh
+# Description: DGX Spark 环境 容器入口脚本，配置并启动 SSH 服务
+# Version:     v1.0
+# Author:      昌国庆 (Leadtek)
+# Date:        2025-12-23
+# =================================================================
 
 set -e
+
+
 
 SSH_PORT="${SSH_PORT:-2233}"
 
